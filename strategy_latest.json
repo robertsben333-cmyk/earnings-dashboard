@@ -1,6 +1,6 @@
 {
-  "report_date": "2026-11-27",
-  "built_at_utc": "2026-12-03T19:59:11+00:00",
+  "report_date": "2026-12-04",
+  "built_at_utc": "2026-12-05T01:23:10+00:00",
   "window": {
     "before_open_session": null,
     "after_close_session": null
@@ -8,8 +8,8 @@
   "invest": [],
   "screened": [
     {
-      "ticker": "CHA",
-      "company": "Chagee Holdings Limited",
+      "ticker": "MOMO",
+      "company": "Hello Group Inc.",
       "session": "BMO",
       "reason": "below_threshold"
     }
