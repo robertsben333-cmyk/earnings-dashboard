@@ -1,6 +1,6 @@
 {
-  "report_date": "2026-12-04",
-  "built_at_utc": "2026-12-10T07:55:07+00:00",
+  "report_date": "2026-12-10",
+  "built_at_utc": "2026-12-11T09:25:51+00:00",
   "window": {
     "before_open_session": null,
     "after_close_session": null
@@ -8,9 +8,15 @@
   "invest": [],
   "screened": [
     {
-      "ticker": "MOMO",
-      "company": "Hello Group Inc.",
-      "session": "BMO",
+      "ticker": "COST",
+      "company": "Costco Wholesale",
+      "session": "AMC",
+      "reason": "below_threshold"
+    },
+    {
+      "ticker": "PL",
+      "company": "Planet Labs",
+      "session": "AMC",
       "reason": "below_threshold"
     }
   ]
